@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MicE.Lib/MicE.Lib.csproj" />
+  <Project Path="MicE/MicE.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
