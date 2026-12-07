@@ -7,7 +7,7 @@
     Title="MicE">
 
     <ShellContent
-        Title="Home"
+        Title="MicE"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 
